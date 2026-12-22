@@ -1,6 +1,12 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <record id="group_student" model="res.groups">
         <field name="name">Helpdesk Student</field>
+    </record>
+
+    <record id="group_helpdesk_manager" model="res.groups">
+        <field name="name">Helpdesk Manager</field>
+        <field name="implied_ids" eval="[(4, ref('group_student'))]"/>
     </record>
 </odoo>
