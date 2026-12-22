@@ -1,3 +1,3 @@
-id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_erp_helpdesk_ticket_student,access.erp.helpdesk.ticket.student,model_erp_helpdesk_ticket,group_student,1,1,1,0
-access_erp_helpdesk_ticket_user,access.erp.helpdesk.ticket.user,model_erp_helpdesk_ticket,base.group_user,1,1,1,0
+access_erp_helpdesk_sla_policy_user,erp.helpdesk.sla.policy.user,model_erp_helpdesk_sla_policy,base.group_user,1,0,0,0
+access_erp_helpdesk_sla_snapshot_user,erp.helpdesk.sla.snapshot.user,model_erp_helpdesk_sla_snapshot,base.group_user,1,1,1,0
+access_erp_helpdesk_sla_escalation_log_user,erp.helpdesk.sla.escalation.log.user,model_erp_helpdesk_sla_escalation_log,base.group_user,1,0,1,0
