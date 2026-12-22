@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="demo_ticket_1" model="erp.helpdesk.ticket">
+        <field name="name">Ticket mẫu 01</field>
+        <field name="state">new</field>
+    </record>
+</odoo>
