@@ -1,3 +1,7 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
 access_erp_helpdesk_ticket_student,access.erp.helpdesk.ticket.student,model_erp_helpdesk_ticket,group_student,1,1,1,0
 access_erp_helpdesk_ticket_user,access.erp.helpdesk.ticket.user,model_erp_helpdesk_ticket,base.group_user,1,1,1,0
+
+access_erp_helpdesk_skill_user,access.erp.helpdesk.skill.user,model_erp_helpdesk_skill,base.group_user,1,1,1,0
+access_erp_helpdesk_assignment_history_manager,access.erp.helpdesk.assignment.history.manager,model_erp_helpdesk_assignment_history,group_helpdesk_manager,1,0,0,0
+access_erp_helpdesk_assignment_wizard_manager,access.erp.helpdesk.assignment.wizard.manager,model_erp_helpdesk_assignment_wizard,group_helpdesk_manager,1,1,1,1
