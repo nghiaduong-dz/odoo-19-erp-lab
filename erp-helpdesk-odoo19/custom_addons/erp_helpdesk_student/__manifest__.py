@@ -8,6 +8,7 @@
         "security/rules.xml",
         "views/student_views.xml",
         "demo/student_demo.xml",
+        'views/assignment_views.xml',
     ],
     "installable": True,
     "application": True,
