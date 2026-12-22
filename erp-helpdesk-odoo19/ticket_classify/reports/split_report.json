@@ -1,0 +1,49 @@
+{
+  "split_strategy": "group_by_requester_ordered_by_first_timestamp (70/15/15)",
+  "leakage_check": {
+    "requester_overlap": 0,
+    "ticket_id_overlap": 0,
+    "status": "PASS"
+  },
+  "splits": {
+    "train": {
+      "n_tickets": 469,
+      "n_requesters": 56,
+      "n_unknown": 32,
+      "labels": {
+        "billing_payment": 93,
+        "bug_crash": 111,
+        "config_setup": 97,
+        "feature_request": 62,
+        "login_auth": 97,
+        "security_incident": 27
+      }
+    },
+    "val": {
+      "n_tickets": 93,
+      "n_requesters": 12,
+      "n_unknown": 9,
+      "labels": {
+        "billing_payment": 9,
+        "bug_crash": 24,
+        "config_setup": 16,
+        "feature_request": 12,
+        "login_auth": 24,
+        "security_incident": 6
+      }
+    },
+    "test": {
+      "n_tickets": 78,
+      "n_requesters": 12,
+      "n_unknown": 4,
+      "labels": {
+        "billing_payment": 12,
+        "bug_crash": 18,
+        "config_setup": 12,
+        "feature_request": 11,
+        "login_auth": 20,
+        "security_incident": 4
+      }
+    }
+  }
+}

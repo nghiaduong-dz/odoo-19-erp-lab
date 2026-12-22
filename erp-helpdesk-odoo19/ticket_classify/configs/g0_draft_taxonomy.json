@@ -1,0 +1,23 @@
+{
+  "draft_status": "PROPOSAL_WAITING_G0",
+  "labels": [
+    "login_auth",
+    "billing_payment",
+    "bug_crash",
+    "config_setup",
+    "feature_request",
+    "security_incident"
+  ],
+  "rare_labels": ["security_incident"],
+  "queues": {
+    "login_auth": "queue_iam",
+    "billing_payment": "queue_billing",
+    "bug_crash": "queue_engineering",
+    "config_setup": "queue_support_l1",
+    "feature_request": "queue_product",
+    "security_incident": "queue_security",
+    "unknown": "queue_triage_manual"
+  },
+  "unknown_label_name": "unknown",
+  "abstain_policy": "Trả abstained=true nếu max_prob < ngưỡng val hoặc phát hiện ngoài dịch vụ; chuyển queue_triage_manual để điều phối duyệt, không tự đặt SLA."
+}

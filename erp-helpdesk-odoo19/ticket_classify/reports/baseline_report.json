@@ -1,0 +1,46 @@
+{
+  "B1_word_lr_raw": {
+    "label_th": 0.5,
+    "abstain_th": 0.5,
+    "macro_f1": 1.0,
+    "micro_f1": 1.0,
+    "rare_security_f1": 1.0,
+    "unknown_abstain_f1": 1.0,
+    "queue_routing_acc": 0.9744,
+    "ece": 0.0539,
+    "brier": 0.0031
+  },
+  "B2_wordchar_cal_tuned": {
+    "label_th": 0.25,
+    "abstain_th": 0.2,
+    "macro_f1": 1.0,
+    "micro_f1": 1.0,
+    "rare_security_f1": 1.0,
+    "unknown_abstain_f1": 1.0,
+    "queue_routing_acc": 0.9615,
+    "ece": 0.0124,
+    "brier": 0.0003
+  },
+  "Abl1_no_calibration": {
+    "label_th": 0.25,
+    "abstain_th": 0.2,
+    "macro_f1": 1.0,
+    "micro_f1": 1.0,
+    "rare_security_f1": 1.0,
+    "unknown_abstain_f1": 1.0,
+    "queue_routing_acc": 0.9872,
+    "ece": 0.0323,
+    "brier": 0.0011
+  },
+  "Abl2_no_char_ngram": {
+    "label_th": 0.25,
+    "abstain_th": 0.2,
+    "macro_f1": 1.0,
+    "micro_f1": 1.0,
+    "rare_security_f1": 1.0,
+    "unknown_abstain_f1": 1.0,
+    "queue_routing_acc": 0.9615,
+    "ece": 0.0125,
+    "brier": 0.0004
+  }
+}
