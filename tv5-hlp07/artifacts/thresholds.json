@@ -1,0 +1,19 @@
+{
+  "finetuned": {
+    "thr": 0.3492342868089283,
+    "val_balanced_acc": 0.391304347826087
+  },
+  "ablation_no_hard_negatives": {
+    "thr": 0.30024045940530775,
+    "val_balanced_acc": 0.17391304347826086
+  },
+  "frozen": {
+    "thr": 0.43962275981903076
+  },
+  "bm25": {
+    "thr": 12.846562586096116
+  },
+  "finetuned_dense_only": {
+    "thr": 0.4574118614196777
+  }
+}

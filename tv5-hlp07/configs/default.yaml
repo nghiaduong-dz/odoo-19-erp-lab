@@ -1,0 +1,17 @@
+seed: 0
+encoder:
+  dim: 128
+  hash_features: 32768      # per vectorizer (word + char) -> 65536 total
+  tau: 0.05
+  lr: 0.002
+  l2_to_init: 0.01
+  batch: 32
+  epochs: 12
+  hard_per_query: 6
+  random_negs: 16
+  log_every: 5
+reranker:
+  pool: 50
+  max_iter: 150
+  max_depth: 4
+  learning_rate: 0.08

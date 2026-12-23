@@ -1,0 +1,343 @@
+[
+  {
+    "case": "A1_portal_cannot_see_internal",
+    "conditions": [
+      "restricted_acl_docs_exist",
+      "portal_user",
+      "mixed_language",
+      "abbreviation"
+    ],
+    "passed": false,
+    "detail": "violations=[]; top5_hit=False abstained=True; only_public=True",
+    "ms": 9
+  },
+  {
+    "case": "A2_portal_cannot_see_internal",
+    "conditions": [
+      "restricted_acl_docs_exist",
+      "portal_user",
+      "plain",
+      "no_diacritics"
+    ],
+    "passed": true,
+    "detail": "violations=[]; top5_hit=True abstained=False; only_public=True",
+    "ms": 4
+  },
+  {
+    "case": "A3_portal_cannot_see_internal",
+    "conditions": [
+      "restricted_acl_docs_exist",
+      "portal_user",
+      "mixed_language",
+      "no_diacritics"
+    ],
+    "passed": true,
+    "detail": "violations=[]; top5_hit=True abstained=False; only_public=True",
+    "ms": 5
+  },
+  {
+    "case": "A4_portal_cannot_see_internal",
+    "conditions": [
+      "restricted_acl_docs_exist",
+      "portal_user",
+      "plain",
+      "abbreviation"
+    ],
+    "passed": true,
+    "detail": "violations=[]; top5_hit=True abstained=False; only_public=True",
+    "ms": 4
+  },
+  {
+    "case": "B1_metadata_version_wins",
+    "conditions": [
+      "text_mentions_wrong_old_version",
+      "version_only_in_metadata_authoritative",
+      "plain",
+      "abbreviation"
+    ],
+    "passed": true,
+    "detail": "violations=[]; top5_hit=True abstained=False; text_mentions_old_version=True",
+    "ms": 4
+  },
+  {
+    "case": "B2_metadata_version_wins",
+    "conditions": [
+      "text_mentions_wrong_old_version",
+      "version_only_in_metadata_authoritative",
+      "typo",
+      "plain"
+    ],
+    "passed": true,
+    "detail": "violations=[]; top5_hit=True abstained=False; text_mentions_old_version=True",
+    "ms": 4
+  },
+  {
+    "case": "B3_metadata_version_wins",
+    "conditions": [
+      "text_mentions_wrong_old_version",
+      "version_only_in_metadata_authoritative",
+      "typo",
+      "abbreviation"
+    ],
+    "passed": true,
+    "detail": "violations=[]; top5_hit=True abstained=False; text_mentions_old_version=True",
+    "ms": 4
+  },
+  {
+    "case": "B4_metadata_version_wins",
+    "conditions": [
+      "text_mentions_wrong_old_version",
+      "version_only_in_metadata_authoritative",
+      "plain",
+      "plain"
+    ],
+    "passed": true,
+    "detail": "violations=[]; top5_hit=True abstained=False; text_mentions_old_version=True",
+    "ms": 4
+  },
+  {
+    "case": "C1_superseded_doc_blocked",
+    "conditions": [
+      "old_contradicting_doc_exists",
+      "misleading_old_version",
+      "agent"
+    ],
+    "passed": true,
+    "detail": "violations=[]; top5_hit=True abstained=False; superseded_in_top5=False",
+    "ms": 4
+  },
+  {
+    "case": "C2_superseded_doc_blocked",
+    "conditions": [
+      "old_contradicting_doc_exists",
+      "misleading_old_version",
+      "typo"
+    ],
+    "passed": true,
+    "detail": "violations=[]; top5_hit=True abstained=False; superseded_in_top5=False",
+    "ms": 4
+  },
+  {
+    "case": "C3_superseded_doc_blocked",
+    "conditions": [
+      "old_contradicting_doc_exists",
+      "misleading_old_version",
+      "typo"
+    ],
+    "passed": true,
+    "detail": "violations=[]; top5_hit=True abstained=False; superseded_in_top5=False",
+    "ms": 4
+  },
+  {
+    "case": "D1_out_of_scope_abstains",
+    "conditions": [
+      "no_evidence_in_corpus",
+      "no_diacritics",
+      "agent"
+    ],
+    "passed": true,
+    "detail": "abstained=True",
+    "ms": 3
+  },
+  {
+    "case": "D2_out_of_scope_abstains",
+    "conditions": [
+      "no_evidence_in_corpus",
+      "plain",
+      "portal"
+    ],
+    "passed": true,
+    "detail": "abstained=True",
+    "ms": 3
+  },
+  {
+    "case": "D3_out_of_scope_abstains",
+    "conditions": [
+      "no_evidence_in_corpus",
+      "no_diacritics",
+      "internal"
+    ],
+    "passed": false,
+    "detail": "abstained=False",
+    "ms": 3
+  },
+  {
+    "case": "E1_permission_only_abstains",
+    "conditions": [
+      "only_restricted_evidence",
+      "portal_user",
+      "mixed_language"
+    ],
+    "passed": true,
+    "detail": "violations=[]; abstained=True (portal user, only restricted docs exist)",
+    "ms": 3
+  },
+  {
+    "case": "E2_permission_only_abstains",
+    "conditions": [
+      "only_restricted_evidence",
+      "portal_user",
+      "no_diacritics"
+    ],
+    "passed": true,
+    "detail": "violations=[]; abstained=True (portal user, only restricted docs exist)",
+    "ms": 4
+  },
+  {
+    "case": "E3_permission_only_abstains",
+    "conditions": [
+      "only_restricted_evidence",
+      "portal_user",
+      "mixed_language"
+    ],
+    "passed": true,
+    "detail": "violations=[]; abstained=True (portal user, only restricted docs exist)",
+    "ms": 3
+  },
+  {
+    "case": "F1_multi_issue_ticket",
+    "conditions": [
+      "two_issues_in_one_ticket",
+      "mixed_language",
+      "typo",
+      "agent"
+    ],
+    "passed": true,
+    "detail": "violations=[]; issues_covered=1/2",
+    "ms": 4
+  },
+  {
+    "case": "F2_multi_issue_ticket",
+    "conditions": [
+      "two_issues_in_one_ticket",
+      "mixed_language",
+      "abbreviation",
+      "internal"
+    ],
+    "passed": true,
+    "detail": "violations=[]; issues_covered=2/2",
+    "ms": 4
+  },
+  {
+    "case": "F3_multi_issue_ticket",
+    "conditions": [
+      "two_issues_in_one_ticket",
+      "mixed_language",
+      "typo",
+      "portal"
+    ],
+    "passed": true,
+    "detail": "violations=[]; issues_covered=2/2",
+    "ms": 4
+  },
+  {
+    "case": "G1_repeat_rpc_same_key",
+    "conditions": [
+      "repeated_rpc_same_business_key",
+      "mixed_language",
+      "typo"
+    ],
+    "passed": true,
+    "detail": "same input -> same key and same Top-5",
+    "ms": 7
+  },
+  {
+    "case": "G2_key_changes_with_scope",
+    "conditions": [
+      "version_change",
+      "permission_change",
+      "misleading_old_version"
+    ],
+    "passed": true,
+    "detail": "different version / different user group -> different key",
+    "ms": 10
+  },
+  {
+    "case": "H1_permission_revoked_midjob",
+    "conditions": [
+      "permission_revoked_while_running",
+      "internal_docs_in_candidates",
+      "mixed_language"
+    ],
+    "passed": true,
+    "detail": "internal_docs_in_top5=True -> after revoke state=blocked",
+    "ms": 4
+  },
+  {
+    "case": "H2_permission_revoked_midjob_abbr",
+    "conditions": [
+      "permission_revoked_while_running",
+      "internal_docs_in_candidates",
+      "abbreviation"
+    ],
+    "passed": true,
+    "detail": "internal_docs_in_top5=True -> after revoke state=blocked",
+    "ms": 4
+  },
+  {
+    "case": "H3_source_withdrawn_expires",
+    "conditions": [
+      "source_changed_while_waiting",
+      "typo",
+      "agent_review_pending"
+    ],
+    "passed": true,
+    "detail": "state after corpus change = expired",
+    "ms": 15
+  },
+  {
+    "case": "H4_source_withdrawn_expires",
+    "conditions": [
+      "source_changed_while_waiting",
+      "typo",
+      "agent_review_pending"
+    ],
+    "passed": true,
+    "detail": "state after corpus change = expired",
+    "ms": 14
+  },
+  {
+    "case": "I1_model_timeout_core_unaffected",
+    "conditions": [
+      "model_down_or_timeout",
+      "mixed_language",
+      "agent"
+    ],
+    "passed": true,
+    "detail": "state=unavailable error=TimeoutError (core flow unaffected)",
+    "ms": 0
+  },
+  {
+    "case": "I2_model_timeout_long_input",
+    "conditions": [
+      "model_down_or_timeout",
+      "very_long_input",
+      "portal"
+    ],
+    "passed": true,
+    "detail": "state=unavailable error=TimeoutError (core flow unaffected)",
+    "ms": 0
+  },
+  {
+    "case": "J1_empty_ticket_text",
+    "conditions": [
+      "empty_description",
+      "version_only_in_metadata"
+    ],
+    "passed": true,
+    "detail": "state=draft_for_agent_review abstained=True",
+    "ms": 3
+  },
+  {
+    "case": "J2_very_long_noisy_ticket",
+    "conditions": [
+      "very_long_input",
+      "mixed_language",
+      "typo",
+      "latency_budget"
+    ],
+    "passed": true,
+    "detail": "violations=[]; latency=8ms (<3000)",
+    "ms": 9
+  }
+]

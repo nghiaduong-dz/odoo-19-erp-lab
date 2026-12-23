@@ -1,0 +1,33 @@
+{
+  "seed": 7,
+  "n_issues": 160,
+  "n_docs": 2246,
+  "n_contexts": 640,
+  "n_pairs": 9477,
+  "n_pos": 1552,
+  "n_neg": 7925,
+  "hard_neg_fraction_of_negs": 0.711,
+  "hard_neg_fraction_of_pairs": 0.594,
+  "contexts_per_split": {
+    "train": 400,
+    "val": 140,
+    "test": 100
+  },
+  "test_cold_start": 40,
+  "unanswerable": {
+    "train": 89,
+    "val": 23,
+    "test": 16
+  },
+  "neg_types": {
+    "easy": 2293,
+    "hard_acl": 636,
+    "hard_feature": 2070,
+    "hard_superseded": 162,
+    "hard_version": 2764
+  },
+  "candidate_docs_by_status": {
+    "active": 2088,
+    "superseded": 158
+  }
+}
